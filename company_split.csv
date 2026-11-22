@@ -1,0 +1,41 @@
+company_id,company_name,split
+BUS001,Atlassian,train
+BUS002,HubSpot,train
+BUS003,DocuSign,train
+BUS004,Zoom Communications,validation
+BUS005,Twilio,train
+BUS006,PTC,train
+BUS007,Guidewire Software,train
+BUS008,Procore Technologies,test
+BUS009,CrowdStrike,train
+BUS010,Zscaler,train
+BUS011,Okta,validation
+BUS012,Cloudflare,train
+BUS013,Akamai Technologies,train
+BUS014,Nutanix,train
+BUS015,SentinelOne,test
+BUS016,Fortinet,train
+BUS017,Marvell Technology,train
+BUS018,Monolithic Power Systems,train
+BUS019,MACOM Technology Solutions,test
+BUS020,Allegro MicroSystems,train
+BUS021,Onto Innovation,test
+BUS022,Amkor Technology,train
+BUS023,Silicon Laboratories,validation
+BUS024,Skyworks Solutions,validation
+BUS025,Snowflake,train
+BUS026,Datadog,train
+BUS027,MongoDB,train
+BUS028,Elastic,train
+BUS029,Confluent,test
+BUS030,DigitalOcean,train
+BUS031,Box,train
+BUS032,Pure Storage,train
+BUS033,NetApp,validation
+BUS034,Ciena,train
+BUS035,Extreme Networks,train
+BUS036,Calix,validation
+BUS037,Ubiquiti,train
+BUS038,Zebra Technologies,train
+BUS039,Belden,test
+BUS040,Lumentum Holdings,train
